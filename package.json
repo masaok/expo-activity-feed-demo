@@ -14,7 +14,7 @@
   "dependencies": {
     "@expo/samples": "~3.0.0",
     "@expo/vector-icons": "^10.0.1",
-    "expo": "^33.0.0",
+    "expo": "^48.0.0",
     "expo-activity-feed": "^0.8.9",
     "expo-asset": "^5.0.0",
     "expo-constants": "^5.0.0",
